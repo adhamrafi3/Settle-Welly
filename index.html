@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settle Wellington · Haere Mai Pōneke — Wellington Newcomers Guide</title>
+  <meta name="description" content="A vibrant, visual, mobile-first guide helping international students, migrants, and newcomers settle in Wellington in their first 30 days.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Arabic:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- City-wide Transit Alert Banner -->
+  <div class="city-alert" role="region" aria-label="Wellington transit updates">
+    <div class="container city-alert__inner">
+      <div class="city-alert__msg">
+        <span class="city-alert__pill">2026–27 Update</span>
+        <span><strong>Metlink &amp; Snapper:</strong> Visa/Mastercard contactless now works on bus &amp; train readers (no free transfers yet), 20% off-peak discount is live, and Motu Move arrives H1 2027. <a href="transport.html">See transport rules →</a></span>
+      </div>
+      <button type="button" class="city-alert__close" aria-label="Dismiss announcement">✕</button>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <span class="brand__emblem" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 17c3-2 6-2 9 0s6 2 9 0"/>
+            <path d="M5 12l4-6 3 4 4-5 3 7"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand__title">Settle Wellington</span>
+          <span class="brand__sub">Haere Mai Pōneke</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="start-here.html">Start Here</a></li>
+          <li><a href="transport.html">Transport</a></li>
+          <li><a href="housing.html">Housing</a></li>
+          <li><a href="food.html">Food & Halal</a></li>
+          <li><a href="faith.html">Faith & Churches</a></li>
+          <li><a href="kiwi-maori.html">Māori & Kiwi</a></li>
+          <li class="nav-dropdown">
+            <button type="button" class="nav-dropdown__btn" aria-expanded="false">More ▾</button>
+            <div class="nav-dropdown__menu">
+              <a href="student-hacks.html">🎓 Universities & Hacks</a>
+              <a href="markets.html">🧺 Markets & Events</a>
+              <a href="explore.html">🚠 Explore Wellington</a>
+              <a href="outdoors.html">🥾 Run, Walk & Play</a>
+              <a href="contribute.html">🤝 Suggest / Report / About</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-toggle-theme aria-label="Toggle dark mode">🌙 Dark</button>
+        <button type="button" class="icon-btn" data-toggle-dir aria-label="Toggle right-to-left layout">RTL</button>
+        <a class="btn-map-nav" href="map.html">📍 Map</a>
+        <button type="button" class="icon-btn nav-toggle" data-drawer-open aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile menu">
+    <div class="mobile-drawer__panel">
+      <div class="mobile-drawer__head">
+        <strong>Haere Mai Pōneke</strong>
+        <button type="button" class="icon-btn" data-drawer-close aria-label="Close menu">✕</button>
+      </div>
+      <nav class="mobile-drawer__nav" aria-label="Mobile navigation">
+        <a href="index.html" aria-current="page">🏠 Home</a>
+        <a href="start-here.html">🧭 Start Here</a>
+        <a href="transport.html">🚌 Getting Around</a>
+        <a href="housing.html">🏡 Housing & Flatting</a>
+        <a href="food.html">🥘 Food & Halal</a>
+        <a href="faith.html">⛪ Faith & Churches</a>
+        <a href="kiwi-maori.html">🌿 Te Ao Māori & Kiwi Life</a>
+        <a href="student-hacks.html">🎓 Universities & Hacks</a>
+        <a href="markets.html">🧺 Markets & Events</a>
+        <a href="explore.html">🚠 Explore Wellington</a>
+        <a href="outdoors.html">🥾 Run, Walk & Play</a>
+        <a href="contribute.html">🤝 Suggest / Report / About</a>
+        <a href="map.html">📍 Interactive Map</a>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Clean Visual Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="reveal">
+          <div class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Kia Ora &amp; Nau Mai · Verified Dec 2026</span>
+          </div>
+          <h1 class="hero__title">From <span>"just landed"</span> to settled in Wellington.</h1>
+          <p class="hero__lead">
+            Plain-English answers for international students, migrants, and newcomers.
+            Find your <span class="glossary-term" title="Red smart card for Metlink buses and trains with 25% student discounts">Snapper</span> card, IRD number, flats, halal food, churches, mosques, Māori culture, and Kiwi habits—all in one place.
+          </p>
+
+          <div class="search-shell">
+            <form class="search-box" role="search" aria-label="Search Wellington newcomer guide">
+              <span aria-hidden="true">🔍</span>
+              <input
+                type="search"
+                data-global-search
+                placeholder="Search anything: Snapper, church, marae, halal, IRD, flat..."
+                aria-label="What do you need?"
+                autocomplete="off"
+              >
+              <button type="submit" class="search-box__btn">Search</button>
+            </form>
+            <div class="search-results" role="region" aria-live="polite" aria-label="Search results"></div>
+          </div>
+
+          <div class="quick-chips" aria-label="Popular searches">
+            <button type="button" class="quick-chip" data-search-fill="Snapper">🚌 Snapper Card</button>
+            <button type="button" class="quick-chip" data-search-fill="Church">⛪ Churches</button>
+            <button type="button" class="quick-chip" data-search-fill="Māori">🌿 Te Ao Māori</button>
+            <button type="button" class="quick-chip" data-search-fill="IRD">🪪 IRD Number</button>
+            <button type="button" class="quick-chip" data-search-fill="Halal">🥩 Halal Food</button>
+            <button type="button" class="quick-chip" data-search-fill="Flat">🏠 Flatting</button>
+            <a class="quick-chip" href="student-hacks.html">🎓 Student Hacks &amp; Unis</a>
+            <a class="quick-chip" href="volunteer.html">🤝 Volunteer &amp; Red Cross</a>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <a class="btn btn--primary" href="start-here.html">Start 30-Day Checklist →</a>
+            <a class="btn btn--secondary" href="map.html">📍 Open Interactive Map</a>
+          </div>
+        </div>
+
+        <!-- Real Wellington Harbour Visual Frame with Floating Pills -->
+        <div class="hero-visual reveal">
+          <div class="float-pill float-pill--1">
+            <img src="assets/logos/snapper-icon.png" alt="" width="18" height="18" style="border-radius:4px;">
+            <span>25% Student Bus Discount</span>
+          </div>
+          <div class="float-pill float-pill--2">
+            <span>🌿 Kia Ora Pōneke</span>
+          </div>
+          <div class="hero-visual__frame">
+            <img class="hero-visual__img" src="assets/images/wellington-harbour-real.jpg" alt="Golden-hour view of Wellington Harbour and the red Wellington Cable Car climbing Kelburn hills">
+            <div class="hero-visual__overlay"></div>
+            <div class="hero-visual__caption">
+              <div>
+                <strong style="display:block;font-size:1.05rem;">Te Whanganui-a-Tara · Wellington</strong>
+                <span style="font-size:0.84rem;color:#DCEEF8;">Harbour, CBD, hillside suburbs, bus &amp; rail</span>
+              </div>
+              <a class="btn btn--teal btn--sm" href="explore.html">Explore City →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated Stats Ribbon -->
+      <div class="container stats-ribbon reveal">
+        <div class="stat-pill">
+          <span class="stat-pill__num" data-count-to="107" data-count-suffix="+">107+</span>
+          <span class="stat-pill__label">Verified Places &amp; Guides</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-pill__num" data-count-to="21" data-count-suffix="">21</span>
+          <span class="stat-pill__label">Churches, Mosques &amp; Temples</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-pill__num" data-count-to="25" data-count-suffix="%">25%</span>
+          <span class="stat-pill__label">Snapper Student Discount</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-pill__num" data-count-to="100" data-count-suffix="%">100%</span>
+          <span class="stat-pill__label">Free &amp; Volunteer-Built</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newcomer Motto Banner -->
+    <section class="section section--compact">
+      <div class="container">
+        <blockquote class="motto-card reveal">
+          <span class="motto-card__label">Our Motto · Take a Breath</span>
+          <p class="motto-card__quote">“Don't rush to anything — the initial phase is to settle with the weather and new environment. Eventually, you will find a balanced life, job, and everything. If there is a will, there is a way.”</p>
+          <span class="motto-card__note">— A gentle reminder for every newcomer starting out in Wellington</span>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Guided Onboarding Persona Helper -->
+    <section class="section section--compact">
+      <div class="container">
+        <div class="persona-box reveal">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+            <div>
+              <h2 class="section__title" style="font-size:1.35rem;">New to Wellington? Pick your situation</h2>
+              <p class="section__sub" style="font-size:0.94rem;">Tap one option to see your top 4 immediate next steps—no guesswork.</p>
+            </div>
+            <a class="btn btn--secondary btn--sm" href="start-here.html">See Full 30-Day Guide →</a>
+          </div>
+          <div class="persona-tabs" role="tablist" aria-label="Choose your arrival profile">
+            <button type="button" class="chip is-active" data-persona="student">🎓 International Student</button>
+            <button type="button" class="chip" data-persona="migrant">💼 Working / Migrant</button>
+            <button type="button" class="chip" data-persona="family">👨‍👩‍👧 Family / Refugee</button>
+            <button type="button" class="chip" data-persona="landed">✈️ Just Landed Today</button>
+          </div>
+          <div id="persona-steps" class="persona-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Cultural & Faith Spotlight Trio -->
+    <section class="section section--compact">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <h2 class="section__title">Culture, Faith &amp; Everyday Life in Pōneke</h2>
+            <p class="section__sub">Explore Te Ao Māori, Kiwi slang &amp; coffee culture, and churches, mosques &amp; temples across Wellington.</p>
+          </div>
+        </div>
+
+        <div class="spotlight-grid">
+          <a class="visual-card reveal" href="kiwi-maori.html">
+            <img class="visual-card__bg" src="assets/images/maori-wharewaka-real.jpg" alt="Te Wharewaka o Pōneke carved Māori waka house with pōhutukawa blossoms on Wellington Waterfront" loading="lazy">
+            <div class="visual-card__scrim"></div>
+            <div class="visual-card__content">
+              <span class="visual-card__tag">🌿 Te Ao Māori · Flip Cards</span>
+              <h3>Māori Culture &amp; Te Reo Phrases</h3>
+              <p>Learn <em>Kia ora</em>, <em>Manaakitanga</em>, marae etiquette, and explore Te Wharewaka &amp; Pipitea Marae.</p>
+              <strong style="color:#5EEAD4;font-size:0.9rem;">Explore Te Ao Māori →</strong>
+            </div>
+          </a>
+
+          <a class="visual-card reveal" href="kiwi-maori.html#kiwi-life">
+            <img class="visual-card__bg" src="assets/images/flat-white-real.jpg" alt="Wellington flat white coffee, fish and chips, and silver fern overlooking Oriental Bay" loading="lazy">
+            <div class="visual-card__scrim"></div>
+            <div class="visual-card__content">
+              <span class="visual-card__tag">☕ Kiwi Culture · Slang</span>
+              <h3>Everyday Kiwi Habits &amp; Slang</h3>
+              <p>Decode <em>"Sweet as"</em>, flat whites, saying thanks to bus drivers, no tipping &amp; Wellington wind tips.</p>
+              <strong style="color:#FDE68A;font-size:0.9rem;">Learn Kiwi Life →</strong>
+            </div>
+          </a>
+
+          <a class="visual-card reveal" href="faith.html">
+            <img class="visual-card__bg" src="assets/images/wellington-church-real.jpg" alt="Historic Wellington timber and brick church courtyard welcoming newcomers" loading="lazy">
+            <div class="visual-card__scrim"></div>
+            <div class="visual-card__content">
+              <span class="visual-card__tag">⛪ Churches · Mosques · Temples</span>
+              <h3>Churches &amp; Places of Worship</h3>
+              <p>11 Wellington churches &amp; cathedrals plus mosques, Hindu mandirs, Sikh Gurudwara &amp; VUW rooms.</p>
+              <strong style="color:#BAE6FD;font-size:0.9rem;">Open Faith Directory →</strong>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Start-Here First 30 Days Progress Card -->
+    <section class="section section--compact">
+      <div class="container">
+        <div class="start-card reveal">
+          <div>
+            <span class="city-alert__pill" style="background:var(--teal-500);color:#06231F;">Start Here · Saved on Your Device</span>
+            <h2 style="margin-top:10px;">Your First 30 Days Essentials</h2>
+            <p>Tick off your essentials right here—or open the full Start Here guide for bank links, IRD tax codes, GP enrolment, and job sites.</p>
+            <div class="progress-track" role="progressbar" aria-label="First 30 days progress">
+              <div class="progress-fill" data-checklist-bar></div>
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px;">
+              <strong data-checklist-count>0 of 5 essentials completed</strong>
+              <a class="btn btn--primary btn--sm" href="start-here.html">Open Full Start Here Guide →</a>
+            </div>
+          </div>
+
+          <div class="start-card__steps" aria-label="Quick essentials checklist">
+            <label class="mini-check"><input type="checkbox" data-checklist-id="ird"><span>1. Apply for your IRD tax number</span></label>
+            <label class="mini-check"><input type="checkbox" data-checklist-id="bank"><span>2. Open an NZ bank account</span></label>
+            <label class="mini-check"><input type="checkbox" data-checklist-id="snapper"><span>3. Get a Snapper card (or contactless)</span></label>
+            <label class="mini-check"><input type="checkbox" data-checklist-id="gp"><span>4. Enrol with a local GP via Healthpoint</span></label>
+            <label class="mini-check"><input type="checkbox" data-checklist-id="tenancy"><span>5. Read Tenancy Services bond rules</span></label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Separated Sections Grid -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <h2 class="section__title">Explore All Separated Guide Pages</h2>
+            <p class="section__sub">Everything is neatly organised into dedicated pages sharing one live map and directory.</p>
+          </div>
+          <a class="btn btn--secondary btn--sm" href="map.html">View All on Map →</a>
+        </div>
+
+        <div class="tiles-grid">
+          <a class="cat-tile reveal" href="start-here.html" style="--tile-color: var(--cat-start);">
+            <div class="cat-tile__top"><div class="cat-tile__icon" aria-hidden="true">🧭</div><span class="cat-tile__count">18 links</span></div>
+            <h3 class="cat-tile__title">Start Here</h3>
+            <p class="cat-tile__desc">30-day checklist, IRD tax number, 5 big NZ banks, GP enrolment, minimum wage &amp; job boards.</p>
+            <span class="cat-tile__go">Open guide →</span>
+          </a>
+
+          <a class="cat-tile reveal" href="transport.html" style="--tile-color: var(--cat-transport);">
+            <div class="cat-tile__top"><div class="cat-tile__icon" aria-hidden="true">🚌</div><span class="cat-tile__count">Snapper · Metlink</span></div>
+            <h3 class="cat-tile__title">Getting Around</h3>
+            <p class="cat-tile__desc">Snapper card, 25% tertiary student discount, contactless cards, 20% off-peak &amp; Motu Move 2027.</p>
+            <span class="cat-tile__go">Transit guide →</span>
+          </a>
+
+          <a class="cat-tile reveal" href="housing.html" style="--tile-color: var(--cat-housing);">
+            <div class="cat-tile__top"><div class="cat-tile__icon" aria-hidden="true">🏠</div><span class="cat-tile__count">Bond &amp; Flats</span></div>
+            <h3 class="cat-tile__title">Housing &amp; Flatting</h3>
+            <p class="cat-tile__desc">Active Facebook flatting groups, Trade Me rooms, 4-week bond rules &amp; scam protection checklist.</p>
+            <span class="cat-tile__go">Find a flat →</span>
+          </a>
+
+          <a class="cat-tile reveal" href="food.html" style="--tile-color: var(--cat-food);">
+            <div class="cat-tile__top"><div class="cat-tile__icon" aria-hidden="true">🛒</div><span class="cat-tile__count">Halal · Free Kai</span></div>
+            <h3 class="cat-tile__title">Food &amp; Shopping</h3>
+            <p class="cat-tile__desc">Halal butchers with status badges, Pak'nSave, Asian/Indian grocers &amp; dignified free meal hubs.</p>
+            <span class="cat-tile__go">Browse food →</span>
+          </a>
+
+          <a class="cat-tile reveal" href="faith.html" style="--tile-color: var(--cat-faith);">
+            <div class="cat-tile__top"><div class="cat-tile__icon" aria-hidden="true">⛪</div><span class="cat-tile__count">21 places</span></div>
+            <h3 class="cat-tile__title">Faith &amp; Churches</h3>
+            <p class="cat-tile__desc">Churches, cathedrals, mosques, Hindu mandirs, Sikh Gurudwara, VUW rooms &amp; Community Finder.</p>
+            <span class="cat-tile__go">Explore faiths →</span>
+          </a>
+
+          <a class="cat-tile reveal" href="kiwi-maori.html" style="--tile-color: #0D9488;">
+            <div class="cat-tile__top"><div class="cat-tile__icon" aria-hidden="true">🌿</div><span class="cat-tile__count">Culture + Slang</span></div>
+            <h3 class="cat-tile__title">Te Ao Māori &amp; Kiwi Life</h3>
+            <p class="cat-tile__desc">Te Reo flip cards, marae etiquette, Kiwi slang, flat white culture, tipping &amp; weather tips.</p>
+            <span class="cat-tile__go">Learn culture →</span>
+          </a>
+
+          <a class="cat-tile reveal" href="markets.html" style="--tile-color: var(--cat-markets);">
+            <div class="cat-tile__top"><div class="cat-tile__icon" aria-hidden="true">🧺</div><span class="cat-tile__count">Sat &amp; Sun</span></div>
+            <h3 class="cat-tile__title">Markets &amp; Events</h3>
+            <p class="cat-tile__desc">Harbourside Market, City Market, Hill St, Lower Hutt Riverbank Market &amp; cultural festivals.</p>
+            <span class="cat-tile__go">See weekend spots →</span>
+          </a>
+
+          <a class="cat-tile reveal" href="explore.html" style="--tile-color: var(--cat-explore);">
+            <div class="cat-tile__top"><div class="cat-tile__icon" aria-hidden="true">🚠</div><span class="cat-tile__count">Free &amp; Iconic</span></div>
+            <h3 class="cat-tile__title">Explore Wellington</h3>
+            <p class="cat-tile__desc">Te Papa, Mount Victoria lookout, Botanic Garden, Cable Car, Zealandia, Wētā Cave &amp; beaches.</p>
+            <span class="cat-tile__go">Discover Pōneke →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Official Logos Convenience Strip -->
+    <section class="section section--compact">
+      <div class="container">
+        <div class="logos-strip reveal">
+          <div class="section__head" style="margin-bottom:4px;">
+            <div>
+              <h2 class="section__title" style="font-size:1.35rem;">Trusted Wellington &amp; NZ Services — One Click Away</h2>
+              <p class="section__sub" style="font-size:0.94rem;">Real official services newcomers need first. Click any logo to open its verified link.</p>
+            </div>
+            <a class="btn btn--secondary btn--sm" href="transport.html">See Snapper &amp; Metlink Guide</a>
+          </div>
+
+          <div class="logos-grid">
+            <a class="logo-pill" href="https://www.snapper.co.nz/tertiary-concessions/" target="_blank" rel="noopener noreferrer"><span class="logo-pill__img-wrap"><img src="assets/logos/snapper-icon.png" alt="Snapper logo"></span><span>Snapper Card</span></a>
+            <a class="logo-pill" href="https://www.metlink.org.nz/fares" target="_blank" rel="noopener noreferrer"><span class="logo-pill__img-wrap" style="background:#003049;"><img src="assets/logos/metlink.png" alt="Metlink Wellington logo"></span><span>Metlink</span></a>
+            <a class="logo-pill" href="https://www.ird.govt.nz/managing-my-tax/ird-numbers/ird-numbers-for-individuals/new-arrival-to-new-zealand---ird-number-application" target="_blank" rel="noopener noreferrer"><span class="logo-pill__img-wrap"><img src="assets/logos/ird-icon.png" alt="IRD logo"></span><span>IRD Number</span></a>
+            <a class="logo-pill" href="https://www.immigration.govt.nz/live/setting-up-your-life-in-new-zealand/managing-your-money-banking-and-taxes-in-new-zealand/banking-in-new-zealand" target="_blank" rel="noopener noreferrer"><span class="logo-pill__img-wrap"><img src="assets/logos/immigration-icon.png" alt="Immigration NZ logo"></span><span>Immigration NZ</span></a>
+            <a class="logo-pill" href="https://www.anz.co.nz/personal/migrants-travel-foreign-exchange/microsite/en/move-to-nz/" target="_blank" rel="noopener noreferrer"><span class="logo-pill__img-wrap"><img src="assets/logos/anz.svg" alt="ANZ logo"></span><span>ANZ Bank</span></a>
+            <a class="logo-pill" href="https://www.bnz.co.nz/personal-banking/moving-to-new-zealand" target="_blank" rel="noopener noreferrer"><span class="logo-pill__img-wrap"><img src="assets/logos/bnz.svg" alt="BNZ logo"></span><span>BNZ Bank</span></a>
+            <a class="logo-pill" href="https://www.kiwibank.co.nz/personal-banking/accounts/" target="_blank" rel="noopener noreferrer"><span class="logo-pill__img-wrap"><img src="assets/logos/kiwibank.svg" alt="Kiwibank logo"></span><span>Kiwibank</span></a>
+            <a class="logo-pill" href="https://www.westpac.co.nz/personal/life-moments/moving-to-new-zealand/" target="_blank" rel="noopener noreferrer"><span class="logo-pill__img-wrap"><img src="assets/logos/westpac.svg" alt="Westpac logo"></span><span>Westpac</span></a>
+            <a class="logo-pill" href="https://www.paknsave.co.nz/" target="_blank" rel="noopener noreferrer"><span class="logo-pill__img-wrap"><img src="assets/logos/paknsave.svg" alt="Pak'nSave logo"></span><span>Pak'nSave</span></a>
+            <a class="logo-pill" href="https://www.woolworths.co.nz/" target="_blank" rel="noopener noreferrer"><span class="logo-pill__img-wrap"><img src="assets/logos/woolworths.svg" alt="Woolworths NZ logo"></span><span>Woolworths</span></a>
+            <a class="logo-pill" href="https://www.newworld.co.nz/" target="_blank" rel="noopener noreferrer"><span class="logo-pill__img-wrap"><img src="assets/logos/newworld-icon.png" alt="New World logo"></span><span>New World</span></a>
+            <a class="logo-pill" href="https://www.trademe.co.nz/flatmates-wanted/wellington" target="_blank" rel="noopener noreferrer"><span class="logo-pill__img-wrap"><img src="assets/logos/trademe-icon.png" alt="Trade Me logo"></span><span>Trade Me</span></a>
+            <a class="logo-pill" href="https://www.seek.co.nz/" target="_blank" rel="noopener noreferrer"><span class="logo-pill__img-wrap"><img src="assets/logos/seek-icon.png" alt="Seek NZ logo"></span><span>Seek Jobs</span></a>
+            <a class="logo-pill" href="https://www.tepapa.govt.nz/" target="_blank" rel="noopener noreferrer"><span class="logo-pill__img-wrap"><img src="assets/logos/tepapa-icon.png" alt="Te Papa logo"></span><span>Te Papa</span></a>
+            <a class="logo-pill" href="https://www.wgtn.ac.nz/students/student-life/our-campuses/tertiary-concession" target="_blank" rel="noopener noreferrer"><span class="logo-pill__img-wrap"><img src="assets/logos/vuw.svg" alt="VUW logo"></span><span>VUW</span></a>
+            <a class="logo-pill" href="https://www.healthpoint.co.nz/" target="_blank" rel="noopener noreferrer"><span class="logo-pill__img-wrap"><img src="assets/logos/healthpoint-icon.png" alt="Healthpoint NZ logo"></span><span>Healthpoint GP</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Suburb Quick-Explore & Map Preview -->
+    <section class="section">
+      <div class="container">
+        <div class="map-preview-banner reveal">
+          <div>
+            <span class="city-alert__pill" style="background:var(--teal-100);color:#065F46;">Explore by Suburb</span>
+            <h2 class="section__title" style="margin-top:10px;">One Map for Everything in Wellington</h2>
+            <p class="section__sub" style="margin-bottom:14px;">
+              Jump straight into pins near your suburb, or filter across free meals, halal shops, churches, mosques, markets, and bus stops:
+            </p>
+            <div class="quick-chips" style="margin-bottom:18px;">
+              <a class="quick-chip" href="map.html?suburb=Te+Aro">📍 Te Aro / CBD</a>
+              <a class="quick-chip" href="map.html?suburb=Kelburn">🎓 Kelburn / VUW</a>
+              <a class="quick-chip" href="map.html?suburb=Newtown">🥩 Newtown</a>
+              <a class="quick-chip" href="map.html?suburb=Kilbirnie">🕌 Kilbirnie</a>
+              <a class="quick-chip" href="map.html?suburb=Thorndon">⛪ Thorndon</a>
+              <a class="quick-chip" href="map.html?suburb=Lower+Hutt">🧺 Lower Hutt</a>
+              <a class="quick-chip" href="map.html?suburb=Porirua">🏘️ Porirua</a>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;">
+              <a class="btn btn--primary" href="map.html">Launch Full Interactive Map →</a>
+              <a class="btn btn--secondary" href="outdoors.html">Run, Walk &amp; Play →</a>
+            </div>
+          </div>
+
+          <a href="map.html" class="hero-scene" style="padding:12px;text-decoration:none;">
+            <svg class="harbour-svg" viewBox="0 0 540 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated Wellington Harbour and moving Cable Car preview">
+              <defs>
+                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D7EFFA"/><stop offset="100%" stop-color="#F7FCFF"/></linearGradient>
+                <linearGradient id="seaGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0E7490"/><stop offset="100%" stop-color="#0B253A"/></linearGradient>
+              </defs>
+              <rect width="540" height="320" fill="url(#skyGrad)"/>
+              <circle cx="448" cy="58" r="28" fill="#FDE68A" opacity="0.9"/>
+              <g class="anim-cloud" opacity="0.88"><ellipse cx="120" cy="54" rx="44" ry="15" fill="#FFFFFF"/><ellipse cx="320" cy="44" rx="38" ry="12" fill="#FFFFFF"/></g>
+              <path d="M0 215 Q110 135 235 175 Q340 100 455 155 L540 140 L540 230 L0 230 Z" fill="#84B8B0"/>
+              <path d="M0 220 L185 95 L275 165 L275 230 L0 230 Z" fill="#1E524E"/>
+              <line x1="75" y1="202" x2="188" y2="132" stroke="#F8FAFC" stroke-width="2.5" stroke-dasharray="6 4"/>
+              <g class="anim-cable-car"><rect x="86" y="172" width="38" height="22" rx="5" fill="#D91E2A" stroke="#FFFFFF" stroke-width="2"/><rect x="92" y="177" width="9" height="8" rx="1.5" fill="#E0F2FE"/><rect x="104" y="177" width="9" height="8" rx="1.5" fill="#E0F2FE"/></g>
+              <rect x="0" y="224" width="540" height="96" fill="url(#seaGrad)"/>
+              <g class="anim-ferry"><path d="M350 250 L440 250 L428 264 L360 264 Z" fill="#FFFFFF"/><rect x="368" y="236" width="48" height="14" rx="3" fill="#F8FAFC"/><rect x="386" y="228" width="8" height="8" fill="#D4DF38"/></g>
+              <g class="anim-wave-slow" stroke="#5EEAD4" stroke-width="3" fill="none" opacity="0.65"><path d="M-20 250 Q20 242 60 250 T140 250 T220 250 T300 250"/></g>
+              <g class="anim-wave-fast" stroke="#BAE6FD" stroke-width="2.5" fill="none" opacity="0.45"><path d="M120 286 Q165 278 210 286 T300 286 T390 286 T480 286"/></g>
+            </svg>
+            <div class="hero-scene__caption">
+              <span><strong>Interactive Map</strong> — 107 pins across Wellington</span>
+              <span style="color:var(--teal-700);font-weight:700;">Open Map →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- This Weekend Strip -->
+    <section class="section section--compact">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <h2 class="section__title">This Weekend in Pōneke</h2>
+            <p class="section__sub">Low-cost &amp; free ways to stock up on produce, meet neighbours, and feel at home.</p>
+          </div>
+          <a class="btn btn--secondary btn--sm" href="markets.html">All Markets &amp; Events →</a>
+        </div>
+
+        <div class="weekend-grid reveal">
+          <a class="weekend-card" href="listing.html?id=waitangi-parkrun">
+            <span class="weekend-card__day">Saturday · 8:00 AM</span>
+            <strong>Waitangi parkrun (5 km · Free)</strong>
+            <span style="color:var(--text-muted);font-size:0.9rem;">Flat waterfront run or walk at Waitangi Park—great way to meet people.</span>
+          </a>
+          <a class="weekend-card" href="listing.html?id=hill-street-market">
+            <span class="weekend-card__day">Saturday · 8:30 AM – 12:30 PM</span>
+            <strong>Hill Street &amp; Riverbank Markets</strong>
+            <span style="color:var(--text-muted);font-size:0.9rem;">Thorndon (St Paul's) &amp; Lower Hutt (Riverbank 6am–2pm) fresh produce.</span>
+          </a>
+          <a class="weekend-card" href="listing.html?id=ekta-food-bank">
+            <span class="weekend-card__day">Saturday · 10:00 AM &amp; 4:30 PM</span>
+            <strong>Ekta Ethnic Food Bank &amp; Free Kitchen</strong>
+            <span style="color:var(--text-muted);font-size:0.9rem;">St Peter's Willis St (10am groceries) &amp; Opera House Manners St (4:30pm hot vegetarian meals).</span>
+          </a>
+          <a class="weekend-card" href="listing.html?id=harbourside-market">
+            <span class="weekend-card__day">Sunday · 7:30 AM – 2:00 PM</span>
+            <strong>Harbourside Market &amp; Gurudwara Langar</strong>
+            <span style="color:var(--text-muted);font-size:0.9rem;">Affordable fruit &amp; veg beside Te Papa, plus free Sunday langar in Naenae.</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="floating-map-pill" href="map.html" aria-label="Open interactive Wellington map"><span>📍</span><span>Map</span></a>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Settle Wellington · Haere Mai Pōneke</h3>
+          <p style="font-size:0.92rem;color:#B8D0E4;margin:0 0 12px;">
+            An open, community-verified newcomer guide for international students, migrants, refugees, and newcomers settling into Wellington, Aotearoa New Zealand.
+          </p>
+          <p style="font-size:0.82rem;color:#93B3CC;margin:0;">
+            Disclaimer: Official logos are trademarks of their owners shown for navigation convenience. For visa advice, consult <a href="https://www.immigration.govt.nz/" target="_blank" rel="noopener noreferrer">Immigration New Zealand</a> or licensed advisers only.
+          </p>
+        </div>
+        <div>
+          <h3>Essentials</h3>
+          <ul>
+            <li><a href="start-here.html">Start Here (30-Day Checklist)</a></li>
+            <li><a href="transport.html">Snapper &amp; Metlink</a></li>
+            <li><a href="housing.html">Housing &amp; Tenant Rights</a></li>
+            <li><a href="food.html">Halal, Groceries &amp; Free Kai</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Culture &amp; Community</h3>
+          <ul>
+            <li><a href="faith.html">Faith &amp; Churches</a></li>
+            <li><a href="kiwi-maori.html">Te Ao Māori &amp; Kiwi Life</a></li>
+            <li><a href="markets.html">Weekend Markets &amp; Events</a></li>
+            <li><a href="explore.html">Explore Wellington</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Help &amp; Accuracy</h3>
+          <ul>
+            <li><a href="outdoors.html">Run, Walk &amp; Play</a></li>
+            <li><a href="map.html">Interactive Map</a></li>
+            <li><a href="contribute.html">Suggest / Report a Link</a></li>
+            <li><a href="contribute.html#privacy">Privacy (NZ Privacy Act 2020)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <blockquote class="footer-motto">“Don't rush to anything — the initial phase is to settle with the weather and new environment. Eventually, you will find a balanced life, job, and everything. If there is a will, there is a way.”</blockquote>
+
+      <div class="footer-credit">
+        <div class="developer-badge">
+          <svg class="kiwi-icon" width="26" height="22" viewBox="0 0 40 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="flex-shrink:0;"><path d="M17 7C10.5 7 5 11.8 5 18c0 4.5 3.3 7.5 8.5 7.5h4.2c4.4 0 7.6-2.5 8.8-6.4l1.1-3.1c.6-1.8.2-3.8-1-5.2-1.8-2.2-5.4-3.8-9.6-3.8Z" fill="#D9A521"/><path d="M26.5 13.8l10.2 5.4c.5.3.2 1-.3.9L25.5 17.5" stroke="#D9A521" stroke-width="2" stroke-linecap="round"/><circle cx="24.2" cy="12.5" r="1.3" fill="#1E2A1D"/><path d="M13 25v4.5M13 29.5h-2.5M13 29.5h2M18.5 25v4.5M18.5 29.5h-2M18.5 29.5h2.5" stroke="#E9D9A6" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>Developed by <strong>Md Adham Wahid</strong>, an international student — voluntarily built to help newcomers in Wellington.</span>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+          <button type="button" class="icon-btn" data-toggle-theme>🌙 Dark</button>
+          <button type="button" class="icon-btn" data-toggle-dir>RTL</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/listings-bundle.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/effects.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+.vercel
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+assets/images/hero-wellington.jpg
+assets/images/maori-culture.jpg
+assets/images/kiwi-life.jpg
+assets/images/wellington-churches-faith.jpg
+
